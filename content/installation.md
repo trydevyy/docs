@@ -33,6 +33,8 @@ chmod +x ./Devyy.AppImage
 
 Use the workspace name in the title bar to switch recent folders. See [Editing and navigation](editing-and-navigation.md) for search, splits, themes, and keyboard shortcuts.
 
+If you already have Devyy installed, follow [Update Devyy](update-devyy.md) for the in-app updater and manual replacement steps. To open another window or choose a root for a monorepo, see [Open and organize projects](workspaces-and-projects.md).
+
 ## If you cannot open the app
 
 - Match the release package to your operating system and CPU. An ARM64 Mac and an Intel Mac need compatible builds.

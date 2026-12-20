@@ -38,7 +38,7 @@ npm run check
 
 The **Docs checks** workflow runs when a pull request opens, receives new commits, is reopened, or becomes ready for review. It parses the resulting set of guides, including unchanged pages, so broken links caused by edits and deletions can be caught. It validates frontmatter, Markdown structure, rendered heading anchors, and internal links. It checks the format of external URLs without requesting them.
 
-To preview the full site, place this checkout beside the [website repository](https://github.com/trydevyy/website) in a directory named `docs`. From the website directory, run `bun install --frozen-lockfile` and `bun run dev`, then open `/docs/`. The website’s development build reads the sibling checkout.
+To preview the site, place this checkout beside the [website repository](https://github.com/trydevyy/website) in a directory named `docs`. From the website directory, run `bun install --frozen-lockfile` and `bun run --filter @devyy/docs dev`, then open `http://localhost:3004/`. The docs app reads the sibling checkout in development.
 
 ## License
 

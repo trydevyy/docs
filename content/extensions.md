@@ -22,6 +22,8 @@ Devyy implements a subset of the VS Code extension API. An extension can appear 
 
 Open **Settings → Language servers** to see detected servers and add a manual configuration. A language server can supply features such as go to definition, formatting, and diagnostics independently of a theme or syntax grammar. If a command cannot be found, make sure the language server is installed and visible on the app’s PATH. Manual settings take priority over detected configurations.
 
+Follow [Set up a language server](language-servers.md) for an example configuration and a way to verify that navigation works.
+
 ## Import preferences
 
 In **Settings → Setup & import**, choose a detected editor and review the proposed changes. Devyy can import compatible editor, appearance, saving, terminal, and global shortcut settings. It leaves the original settings files untouched. Suggested extensions still need to be installed separately.

@@ -11,10 +11,14 @@ Devyy has a built-in agent in the right sidebar. Configure a provider in **Setti
 
 1. Open a project, then open the agent sidebar.
 2. Select your configured model and start a new conversation.
-3. Attach a file or selection for context. Inspect the attachments before sending, especially if the file contains credentials or private data.
+3. Select the relevant code and choose **Attach** in the composer. You can also attach files, problems, or terminal output when the question depends on them.
 4. Ask a specific question, such as “Where does this function handle an empty input, and what behavior should a test cover?”
 
-An attached file is shared with the configured provider. If you switch providers, review what context the conversation will send.
+Review the attachment chips before sending. Devyy sends the attached content to the configured provider. If a log contains credentials or private data, copy a sanitized excerpt into your message. If a snapshot is truncated, attach a smaller selection with the relevant lines.
+
+## Choose a mode for the task
+
+Open **Agent options** in the composer. Choose **Ask** to understand code, **Plan** to outline an implementation, **Review** to inspect changes, or **Agent** to request an implementation. The **Agent workspace access** setting controls which workspace operations the provider can request.
 
 ## Choose workspace access
 
@@ -28,6 +32,8 @@ These grants are scoped to the current workspace session. Start with attachments
 
 ## Review and save a proposed edit
 
-Use **Review diff** to inspect the proposal. **Apply to editor** puts it in an unsaved buffer. Check the result, then save it using the normal editor command. If the file changed since the proposal was created, request a fresh proposal before applying.
+Use **Review diff** to inspect the proposal. For a text edit, **Apply to editor** puts the change in an unsaved buffer. Check the result, then save the file. If the file changed since the proposal was created, request a fresh proposal before applying.
+
+After saving, review the [Git diff](terminal-and-git.md#review-and-commit-changes) and run the project's relevant [test command](run-and-debug.md#run-a-project-command).
 
 AI code suggestions are a separate editor preference. You can use agent chat with AI completions disabled.
