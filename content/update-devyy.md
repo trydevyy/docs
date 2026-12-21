@@ -5,15 +5,23 @@ section: Get started
 order: 12
 ---
 
-Devyy checks GitHub for the latest public release. You can install it from the desktop app or update manually using the package for your operating system and CPU.
+Start in **About devyy** to see your version and check for a newer public release. If the in-app update is unavailable, you can install the new package yourself.
 
 ## Update from the desktop app
 
-1. In each Devyy window, run **Save all files** from the Command palette. Finish any terminal or debug work you need before restarting.
-2. Open **Settings → About devyy** and choose **Check for updates**. You can also use **Update** in the title bar when it appears.
-3. If an update is available, choose **Release notes** to see what changed, then select **Install v…**.
-4. Choose **Install and restart**. Devyy downloads and verifies the update before handing off installation. A Debian installation can prompt for system authorization.
-5. After Devyy reopens, check **Version** in **About devyy**. Reopen your project from the workspace picker if needed.
+:::steps
+:::step title="Save your work"
+Run **Save all files** from the Command palette in each window. Finish any terminal commands or debug sessions you need before Devyy restarts.
+:::
+
+:::step title="Check for an update"
+Open **Settings → About devyy** and choose **Check for updates**. You can also use **Update** in the title bar when it appears.
+:::
+
+:::step title="Install and confirm the version"
+Read **Release notes**, then select **Install v… → Install and restart**. Devyy verifies the download before installing it. A Debian installation can prompt for system authorization. When Devyy reopens, check **Version** in **About devyy**.
+:::
+:::
 
 ## Update manually
 
@@ -26,7 +34,9 @@ Save your work, quit Devyy, and open the [latest GitHub release](https://github.
 | Debian package | Install the new DEB with your package manager. On Debian or Ubuntu, use `sudo apt install ./<downloaded-filename>.deb` with the actual filename. |
 | Linux AppImage | Make the new AppImage executable and launch it. If you pinned the old AppImage or made a launcher for it, point that shortcut to the new file. |
 
-If a package manager maintains your copy, use that package manager to update it.
+:::note
+If a package manager maintains your copy, use it to update Devyy.
+:::
 
 ## If the update fails
 

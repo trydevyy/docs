@@ -5,7 +5,7 @@ section: Get started
 order: 15
 ---
 
-A Devyy account is optional for local editing. Use one when you want to sign in on more than one device and sync supported editor preferences.
+If you use Devyy on two computers, signing in lets you bring your themes, shortcuts, and other supported preferences with you. You can also keep editing local projects as a guest.
 
 ## Connect the desktop editor
 
@@ -14,7 +14,9 @@ A Devyy account is optional for local editing. Use one when you want to sign in 
 3. Confirm the device shown by the browser, then choose **Open Devyy** to return to the desktop app.
 4. In **Account & sync → Sync this device**, choose what you want to sync.
 
-The device authorization starts in the desktop app. If the browser says the link expired, start again from the app so it can generate a fresh request.
+:::accordion title="The sign-in link expired"
+Start sign-in again from **Account & sync** in Devyy. The desktop app creates a fresh request for your device.
+:::
 
 ## Choose what to sync
 
@@ -24,8 +26,16 @@ Under **Keep specific preferences on this device**, select settings such as **In
 
 ## Move to another device
 
-1. On the device whose settings you want to keep, choose **Upload from this device**.
-2. Sign in to the same account on your second device and review its sync selections.
-3. Choose **Apply account settings** and review any prompts to install missing packages. Applying or uploading settings turns on automatic sync for the selected categories.
+:::steps
+:::step title="Upload from the first device"
+On the computer whose settings you want to keep, select the categories you want to sync and choose **Upload from this device**.
+:::
 
-Your project files stay in the local folder or on the SSH server where you opened them. Clone or transfer the project separately, then [open its folder](workspaces-and-projects.md).
+:::step title="Apply settings on the second device"
+Sign in to the same account, review the sync selections, and choose **Apply account settings**. Review any prompts to install missing packages. Uploading or applying settings turns on automatic sync for the selected categories.
+:::
+:::
+
+:::note
+Your project files stay in the local folder or on the SSH host where you opened them. Clone or transfer the project separately, then [open its folder](workspaces-and-projects.md).
+:::

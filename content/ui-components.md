@@ -5,11 +5,11 @@ section: Reference
 order: 90
 ---
 
-To inspect an example's markup, open the menu next to **Copy page** and choose **View as Markdown**.
+Try the examples here before using them in a guide. To copy an example's markup, open the menu next to **Copy page** and choose **View as Markdown**.
 
 ## Text and headings
 
-Use **bold** for controls, *emphasis* for a change in tone, and `inline code` for filenames or commands. Use ~~strikethrough~~ to show text that has been superseded. A link can point to [another guide](installation.md) or jump to [a section on this page](#code-blocks-and-groups).
+Use **bold** for controls such as **Open folder**, *emphasis* when a word needs extra attention, and `inline code` for names like `package.json`. Use ~~strikethrough~~ when the old text still matters. You can link to [another guide](installation.md) or jump to [a section on this page](#code-blocks-and-groups).
 
 ### Keyboard shortcuts and badges
 
@@ -87,6 +87,8 @@ Discarding a working-tree change removes the unsaved and unstaged edits for that
 :::
 
 ## Tabs and accordion
+
+Use tabs for alternatives, such as shortcuts on different platforms. Put optional details in an accordion so the main steps stay easy to scan.
 
 :::tabs
 :::tab title="macOS" icon="apple"

@@ -5,35 +5,55 @@ section: Get started
 order: 10
 ---
 
-Devyy is a desktop code editor. Local editing, search, and the terminal work without signing in. You can connect an account or AI provider later if you need it.
+Pick the installer for your computer, then open a folder to start editing. You can edit, search, and use the terminal as a guest.
 
 ## Download and install
 
-Go to [Devyy downloads](https://www.devyy.dev/download/) and select your operating system. Download the package that matches your machine when the release offers multiple architectures.
+Open [Devyy downloads](https://www.devyy.dev/download/) and match the package to your operating system and CPU.
 
-| Platform | Package | What to do |
-| --- | --- | --- |
-| Windows | EXE installer | Run the setup program and open Devyy from Start when installation finishes. The editor uses the Microsoft Edge WebView2 runtime. |
-| macOS | DMG | Open the disk image, drag Devyy to Applications, and launch it from there. |
-| Linux | DEB or AppImage | Install the DEB through a compatible package manager, or mark the AppImage executable and run it. |
+:::tabs
+:::tab title="Windows"
+Run the EXE installer, then open Devyy from Start. Devyy uses the Microsoft Edge WebView2 runtime to display the editor.
+:::
 
-On Linux, if you're using an AppImage, replace the sample filename with the exact file you downloaded.
+:::tab title="macOS"
+Choose **ARM64** for Apple silicon or **x64** for Intel. Open the DMG, drag Devyy into **Applications**, and launch it from there.
+:::
+
+:::tab title="Linux"
+Use the DEB if your package manager supports it. For the AppImage, open a terminal in the download folder and replace the example filename with the file you downloaded.
+
 
 ```sh
 chmod +x ./Devyy.AppImage
 ./Devyy.AppImage
 ```
+:::
+:::
 
 ## Open a project
 
-1. Launch Devyy. You can complete the setup flow or adjust those preferences later in Settings.
-2. Press **⌘ O** on macOS or **Ctrl O** on Windows and Linux, then select your project folder.
-3. Choose a file from the project explorer, or press **⌘ P** or **Ctrl P** and type part of its name.
-4. Make a change and press **⌘ S** or **Ctrl S** to save it.
+:::steps
+:::step title="Choose a folder"
+Launch Devyy and complete setup if you want to set preferences now. Press **⌘ O** on macOS or **Ctrl O** on Windows or Linux, then select your project folder.
+:::
+
+:::step title="Open and save a file"
+Choose a file in Explorer or press **⌘ P** or **Ctrl P** and type part of its name. Make a change and press **⌘ S** or **Ctrl S** to save.
+:::
+:::
 
 Use the workspace name in the title bar to switch recent folders. See [Editing and navigation](editing-and-navigation.md) for search, splits, themes, and keyboard shortcuts.
 
-If you already have Devyy installed, follow [Update Devyy](update-devyy.md) for the in-app updater and manual replacement steps. To open another window or choose a root for a monorepo, see [Open and organize projects](workspaces-and-projects.md).
+:::cards
+:::card title="Already have Devyy?" icon="download" href="update-devyy.md"
+Check for an update or replace your installation manually.
+:::
+
+:::card title="Working across packages?" icon="folder" href="workspaces-and-projects.md"
+Choose a workspace root or open a second project window.
+:::
+:::
 
 ## If you cannot open the app
 

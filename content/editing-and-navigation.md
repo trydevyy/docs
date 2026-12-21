@@ -5,11 +5,19 @@ section: Workbench
 order: 20
 ---
 
-Open a folder before using project search or the explorer. The project tree works with files on disk. Unsaved editor changes stay in their tabs until you save them.
+Open a folder to populate Explorer and search across the project. If you have just edited a file and want to find the new text in workspace search, save the file first.
 
 ## Move around your project
 
-Use the file picker when you know the filename and workspace search when you know text inside a file. Workspace search respects Git ignore rules and skips generated folders.
+:::cards
+:::card title="Find a file" icon="folder"
+Open the file picker when you remember part of a filename or path. Use the arrow keys to select the match, then press **Enter**.
+:::
+
+:::card title="Find text across files" icon="search"
+Use workspace search when you remember text from the file. Select a match to jump to its line.
+:::
+:::
 
 | Action | macOS | Windows and Linux |
 | --- | --- | --- |
@@ -20,9 +28,11 @@ Use the file picker when you know the filename and workspace search when you kno
 | Save the active file | ⌘ S | Ctrl S |
 | Go to a line | ⌘ L | Ctrl L |
 
-The file picker highlights matching parts of a path. Use the arrow keys to choose a result and **Enter** to open it. To review or change a binding, go to **Settings → Keyboard shortcuts** and search for the command.
+To change a binding, go to **Settings → Keyboard shortcuts** and search for the command name.
 
-In workspace search, select **Match case** when capitalization distinguishes the result you need. Select a match to jump to its line. If you are tracing a symbol across a project, a configured [language server](language-servers.md) can provide **Go to definition** or **Find all references**.
+:::tip
+If workspace search misses a file, check Git ignore rules and generated folders. Turn on **Match case** when capitalization matters. For symbol navigation such as **Go to definition**, [configure a language server](language-servers.md).
+:::
 
 ## Work with two files
 

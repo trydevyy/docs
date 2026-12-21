@@ -5,20 +5,40 @@ section: Coding agent
 order: 50
 ---
 
-Devyy has a built-in agent in the right sidebar. Configure a provider in **Settings → AI providers** before starting a conversation. The setup depends on the provider. For example, ChatGPT uses an account authorization flow, while an API provider can require credentials and a model selection.
+Open the agent in the right sidebar when you want help with code in Devyy. First connect a provider in **Settings → AI providers**. Depending on the provider, you may need to authorize an account, enter API credentials, or select a model.
 
 ## Ask about a file
 
-1. Open a project, then open the agent sidebar.
-2. Select your configured model and start a new conversation.
-3. Select the relevant code and choose **Attach** in the composer. You can also attach files, problems, or terminal output when the question depends on them.
-4. Ask a specific question, such as “Where does this function handle an empty input, and what behavior should a test cover?”
+:::steps
+:::step title="Start a conversation"
+Open your project and the agent sidebar, then select your configured model.
+:::
 
-Review the attachment chips before sending. Devyy sends the attached content to the configured provider. If a log contains credentials or private data, copy a sanitized excerpt into your message. If a snapshot is truncated, attach a smaller selection with the relevant lines.
+:::step title="Attach the code you mean"
+Select the relevant lines and choose **Attach** in the composer. You can also attach files, problems, or terminal output when they help explain the question.
+:::
+
+:::step title="Ask about a specific behavior"
+Try “Where does this function handle an empty input, and what should a test cover?”
+:::
+:::
+
+:::note
+Review the attachment chips before sending. The configured provider receives the attached content. If a log contains credentials or private data, paste a sanitized excerpt. If an attachment is truncated, select a smaller range around the lines that matter.
+:::
 
 ## Choose a mode for the task
 
-Open **Agent options** in the composer. Choose **Ask** to understand code, **Plan** to outline an implementation, **Review** to inspect changes, or **Agent** to request an implementation. The **Agent workspace access** setting controls which workspace operations the provider can request.
+Open **Agent options** in the composer.
+
+| Mode | When to use it |
+| --- | --- |
+| **Ask** | Understand existing code or behavior |
+| **Plan** | Outline an implementation before writing code |
+| **Review** | Inspect a set of changes |
+| **Agent** | Request an implementation |
+
+Use **Agent workspace access** to choose which workspace operations the provider can request.
 
 ## Choose workspace access
 

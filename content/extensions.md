@@ -5,7 +5,7 @@ section: Workbench
 order: 40
 ---
 
-Open **Settings → Extensions** to search Open VSX and manage installed packages. You can also install a local `.vsix` from a source you trust.
+Open **Settings → Extensions** to browse Open VSX or manage what you already installed. If you have a trusted extension package on disk, you can install the `.vsix` directly.
 
 ## Install and verify an extension
 
@@ -14,15 +14,19 @@ Open **Settings → Extensions** to search Open VSX and manage installed package
 3. Check the **Installed** list for status or activation errors.
 4. Open a file in the extension’s target language and try the feature you installed it for.
 
-Devyy can use contributions such as TextMate grammars, snippets, themes, and file associations. Some extensions also run JavaScript using the Devyy extension host, which requires **Node.js 20 or later** on the desktop app’s PATH. Check `node --version`, restart Devyy after making PATH changes, and recheck the extension’s status.
+Devyy supports contributions such as TextMate grammars, snippets, themes, and file associations. Extensions that run JavaScript through the Devyy extension host need **Node.js 20 or later** on the desktop app's PATH.
 
-Devyy implements a subset of the VS Code extension API. An extension can appear in the registry and still rely on unsupported workbench APIs. Check the activation error before troubleshooting the feature itself. Extension code runs with your user account’s permissions.
+:::accordion title="An installed extension does not activate"
+Check the activation error under **Installed**. Run `node --version` and restart Devyy if you changed PATH. If Node is available, the extension may use a VS Code workbench API Devyy does not support yet. Install packages you trust because extension code runs with your user account's permissions.
+:::
 
 ## Configure a language server
 
 Open **Settings → Language servers** to see detected servers and add a manual configuration. A language server can supply features such as go to definition, formatting, and diagnostics independently of a theme or syntax grammar. If a command cannot be found, make sure the language server is installed and visible on the app’s PATH. Manual settings take priority over detected configurations.
 
-Follow [Set up a language server](language-servers.md) for an example configuration and a way to verify that navigation works.
+:::card title="Set up a language server" icon="terminal" href="language-servers.md"
+Configure a server and test **Go to definition** on a symbol in your project.
+:::
 
 ## Import preferences
 

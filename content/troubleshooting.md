@@ -5,7 +5,7 @@ section: Get started
 order: 18
 ---
 
-Start with the symptom you can reproduce. Check whether it occurs in one file, one project, or every Devyy window. For project-specific problems, try the same action in a small local folder with a sample file.
+Try the same action in a small local folder with a sample file. If it works there, compare what is different about the original project, such as its workspace root, terminal profile, or language server.
 
 ## Find the relevant details
 
@@ -18,11 +18,22 @@ Start with the symptom you can reproduce. Check whether it occurs in one file, o
 | A file is missing from workspace search | Confirm you opened the intended root, saved the file, and checked Git ignore rules and **Match case**. See [Editing and navigation](editing-and-navigation.md). |
 | A forwarded page fails to load | Test the service where it runs, then check the selected port and protocol. See [Forward ports and share a preview](port-forwarding.md). |
 
-Use **Problems** for file diagnostics and the **Output** tab for startup or integration messages. Read the first error related to the failing action. Later errors can follow from the same failed step.
+:::tip
+Use **Problems** for file diagnostics and **Output** for startup or integration messages. Read the first error tied to the action you just tried. Later messages can be caused by that same failure.
+:::
 
 ## Report a problem
 
-1. Open **Settings → About devyy** and choose **Copy app details**. If the app will not open, record the downloaded package name and operating system instead.
-2. Write down what you expected, what happened, and the shortest sequence that reproduces it. Include whether you used a local folder or SSH, and which extension, language server, or provider was involved.
-3. Include the relevant error or output lines and, when possible, a small example that reproduces the problem. Remove tokens, credentials, private paths, and customer data before posting.
-4. File the report in the [Devyy issue tracker](https://github.com/trydevyy/devyy/issues/new/choose).
+:::steps
+:::step title="Copy your app details"
+Open **Settings → About devyy** and choose **Copy app details**. If Devyy will not open, record the downloaded package name and your operating system.
+:::
+
+:::step title="Write down what happened"
+Include what you expected, what happened, and the shortest steps that reproduce it. Mention whether the workspace was local or over SSH and which extension, server, or provider was involved.
+:::
+
+:::step title="File the report"
+Share the relevant output and a small example if you have one. Remove tokens, credentials, private paths, and customer data before posting in the [Devyy issue tracker](https://github.com/trydevyy/devyy/issues/new/choose).
+:::
+:::

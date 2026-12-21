@@ -5,28 +5,34 @@ section: Workbench
 order: 34
 ---
 
-Open **Run & Debug** in the sidebar with a local project open. Use **Run** for project commands and **Debug** when you need to pause execution and inspect program state.
+With a local project open, select **Run & Debug** in the sidebar. Use **Run** to start a script or test. Switch to **Debug** when you want to stop on a line and look at the program's values.
 
 ## Run a project command
 
-In the **Run** tab, choose a command and read its output in the integrated terminal. Devyy can show Cargo commands from a root `Cargo.toml`, scripts from a root `package.json`, or a pytest command for a Python project. For JavaScript scripts, the lockfile determines which package manager Devyy uses, with npm as the default. Check that the selected terminal is at the project root and ready to accept a command.
+Choose a command in **Run** and watch its output in the integrated terminal. Devyy looks for a root `Cargo.toml`, a root `package.json`, or a Python project. For `package.json` scripts, Devyy uses the lockfile to pick a package manager and defaults to npm. Check that the selected terminal is at the project root and ready for a command.
 
-If you see **No project tasks found**, or the script belongs to a nested package, open the terminal, change to the directory that owns the script, and run it using the project's usual command. Install the project dependencies and toolchain using the project's own instructions.
+:::accordion title="The script is missing from Run"
+If you see **No project tasks found** or the script belongs to a nested package, open the terminal in the directory that owns it. Run the project's usual command there. Follow the project setup instructions for dependencies and tooling.
+:::
 
 ## Pause at a breakpoint
 
-1. Prepare the debugger on the computer running Devyy.
+Prepare the debugger on the computer running Devyy.
 
-   | Project | Prerequisite |
-   | --- | --- |
-   | Rust, C, or C++ | Build a binary with debug symbols. Make `lldb-dap` available on Devyy's PATH. |
-   | Python | Install `debugpy` into the interpreter Devyy launches. It runs `python` on Windows and `python3` on macOS and Linux. |
+:::tabs
+:::tab title="Rust, C, or C++"
+Build a binary with debug symbols and make `lldb-dap` available on Devyy's PATH. Choose **Rust / C / C++ (LLDB)** in **Run & Debug → Debug**.
+:::
 
-2. Open the source file and click beside an executable line number to add a breakpoint.
-3. In **Run & Debug → Debug**, choose **Rust / C / C++ (LLDB)** or **Python (debugpy)**.
-4. Enter the path to the compiled program or Python script relative to the workspace root. Use **Choose file** to select a file inside the workspace.
-5. Select **Start debugging**. If the debugger stops at entry, choose **Continue** to reach your breakpoint.
-6. When execution pauses, select a stack frame and inspect its variables. Use the step controls to advance through the code.
+:::tab title="Python"
+Install `debugpy` into the interpreter Devyy launches. It uses `python` on Windows and `python3` on macOS and Linux. Choose **Python (debugpy)** in **Run & Debug → Debug**.
+:::
+:::
+
+1. Open a source file and click beside an executable line number to add a breakpoint.
+2. Enter the path to the compiled program or Python script relative to the workspace root. **Choose file** can fill in the path for a file inside the workspace.
+3. Select **Start debugging**. If the debugger pauses at entry, choose **Continue** to reach your breakpoint.
+4. Select a stack frame and inspect its variables. Use the step controls to move through the code.
 
 If the adapter fails to start, check its executable and restart Devyy after changing its PATH. If a compiled program misses a breakpoint, rebuild with debug symbols and confirm that **Program to debug** points to the fresh binary.
 

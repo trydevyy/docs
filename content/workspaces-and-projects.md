@@ -5,14 +5,15 @@ section: Workbench
 order: 22
 ---
 
-The folder you open is the workspace root. It gives Explorer and workspace search their scope and gives new local project terminals a starting directory. Pick a root that includes the files you need for the task.
+The folder you open becomes your workspace root. It decides what you see in Explorer, where workspace search looks, and where a new local terminal starts.
 
 ## Choose the project folder
 
-1. Run **Open folder** from the Command palette or press **⌘ O** on macOS or **Ctrl O** on Windows and Linux.
-2. For a single application, choose the directory containing its project files. For a monorepo, choose the repository root to search across packages, or open a single package when you want a smaller search scope.
-3. Check the workspace name in the title bar and open a project file from Explorer.
-4. Open a terminal and check its working directory before running a project command. Use `cd` to move into a nested package when its scripts expect that directory.
+Run **Open folder** from the Command palette or press **⌘ O** on macOS or **Ctrl O** on Windows and Linux. Select the directory containing the files you need, then check the workspace name in the title bar.
+
+:::tip
+In a monorepo, open the repository root to search across packages. If you are working in one package, open just that folder or use `cd` in the terminal before running its scripts.
+:::
 
 For code on another machine, follow [Remote workspaces over SSH](remote-workspaces.md).
 
@@ -26,7 +27,14 @@ Choose **File → New Window** and open the other folder to keep both projects v
 
 Choose **File → Open Archive** or drop a supported archive into Devyy. ZIP, 7z, TAR, and compressed TAR files are supported.
 
-- From the welcome screen, Devyy extracts beside the archive and opens the extracted folder.
-- With a local project already open, Devyy extracts into a new subfolder in that project. Open the extracted folder separately if it has its own project scripts or Git repository.
+:::tabs
+:::tab title="Welcome screen"
+Devyy extracts the archive beside the original file and opens the extracted folder.
+:::
+
+:::tab title="Local project open"
+Devyy extracts into a new subfolder in your current project. Open the extracted folder separately if it has its own project scripts or Git repository.
+:::
+:::
 
 Use the extraction message to find the destination. If you opened a project at the wrong level, run **Open folder** again and select the directory you want.

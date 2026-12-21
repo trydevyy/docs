@@ -5,7 +5,7 @@ section: Workbench
 order: 44
 ---
 
-Open **Settings** with **⌘ ,** on macOS or **Ctrl ,** on Windows and Linux. Use settings search to find a control by name.
+Open **Settings** with **⌘ ,** on macOS or **Ctrl ,** on Windows and Linux. If you already know the control's name, type it in settings search to go straight to it.
 
 ## Choose a theme and adjust readability
 
@@ -19,10 +19,20 @@ In **Themes**, use **Import theme JSON** for a Devyy theme file. If you installe
 
 Open **Files & saving** to turn on **Auto save** and choose an **Auto save delay**. This affects tools that read files from disk, including Git and project commands. Keep auto save off if you want to decide when a partially edited file reaches those tools.
 
-Use **Save all files** from the Command palette before running a test that depends on changes in several tabs.
+:::tip
+Run **Save all files** from the Command palette before starting a test that depends on edits in several tabs.
+:::
 
 ## Change a shortcut
 
 Open **Keyboard shortcuts** and search by command name, such as **Focus terminal** or **Go to file**. Edit the binding and try it with focus in the part of the editor where you will use it. If two commands use the same keys, search for both commands and assign distinct bindings.
 
-To bring over settings from another editor, use [Setup & import](extensions.md#import-preferences). To share supported preferences between Devyy installations, see [Account and sync](account-and-sync.md).
+:::cards
+:::card title="Bring settings from another editor" icon="download" href="extensions.md#import-preferences"
+Preview the settings Devyy can import before applying them.
+:::
+
+:::card title="Keep two devices in sync" icon="account" href="account-and-sync.md"
+Choose which preferences travel with your Devyy account.
+:::
+:::

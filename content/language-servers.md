@@ -5,7 +5,7 @@ section: Workbench
 order: 42
 ---
 
-A language server analyzes code in your project. Its capabilities depend on the language and server. For example, a file can have syntax colors from a grammar while features such as **Go to definition** depend on a working language server.
+If you want **Go to definition**, diagnostics, or formatting, check whether a language server is running for the file you have open. Syntax colors can come from a grammar on its own. The server decides which analysis features are available.
 
 ## Check the active configuration
 
@@ -31,9 +31,12 @@ Install the language server on the computer running Devyy. As an example, if you
 
 ## Diagnose navigation or formatting problems
 
-- Check **Problems** for reported diagnostics and **Output** for language server startup messages. An empty **Problems** list can mean the server has no diagnostics for the open files.
-- If the executable cannot start, verify its path and arguments. Open the folder containing the project's manifest so the server can discover the project.
-- Try **Find all references** or **Format document** if the server advertises that feature. Formatting can also come from a compatible extension.
-- Use **Reset server** on a customized entry to remove the override, then check the resulting configuration.
+:::accordion title="The executable won't start"
+Check **Output** for startup messages, then verify the executable path and arguments. Open the folder containing the project's manifest so the server can discover it. Use **Reset server** to remove a custom override if you need to return to the detected configuration.
+:::
+
+:::accordion title="The server runs but a feature is missing"
+Check **Problems** for diagnostics. An empty list can mean the server found nothing to report. Try a capability the server supports, such as **Find all references**. If formatting is unavailable, check whether your server or a compatible extension provides it.
+:::
 
 See [Extensions and settings import](extensions.md) if you also need a grammar, snippets, or an extension-provided feature.

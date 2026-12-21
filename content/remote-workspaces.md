@@ -5,16 +5,23 @@ section: Remote development
 order: 60
 ---
 
-Use **Remote Explorer** when the project files and tools live on another machine. You need a reachable SSH server, an account on that server, and access to the remote project directory.
+Use **Remote Explorer** to work on a project whose files and tools live on another machine. Before connecting, have the SSH host, your username, and the path to the project's folder handy.
 
 ## Add a server
 
-1. Open **Remote Explorer** and choose **Add host** or **Add SSH server**.
-2. Enter the host, username, and **Project folder** on the remote host. Leave **SSH port** at `22` unless your server uses a different port. Use **Choose key** if the server needs a specific private key, then select **Save server**.
-3. Choose **Open workspace** from the server's actions menu. If prompted, provide the SSH password or the passphrase for an encrypted private key.
-4. At **Verify the SSH server**, compare the fingerprint with a trusted value from the server administrator before accepting it. Investigate unexpected changes before proceeding.
+:::steps
+:::step title="Save the host"
+Choose **Add host** or **Add SSH server** in **Remote Explorer**. Enter the hostname, username, and remote **Project folder**. Leave **SSH port** at `22` unless your server uses a different port. Use **Choose key** if the host requires a specific private key, then select **Save server**.
+:::
 
-Once connected, open a file and verify the remote path in the project tree. Files, terminal sessions, and Git operations in the workspace use the remote host. Install project tooling on that host if the remote terminal cannot find it.
+:::step title="Connect and verify the host"
+Choose **Open workspace** from the server's menu. If prompted, enter your SSH password or your private key's passphrase. At **Verify the SSH server**, compare the displayed fingerprint with the one from your server administrator before accepting it. If it differs, check with the administrator before connecting.
+:::
+:::
+
+:::note
+Files, terminal sessions, and Git operations in an SSH workspace use the remote host. If a command is missing, check whether the tool is installed on that machine.
+:::
 
 To work from a subfolder, right-click it in Explorer and choose **Set as SSH project folder**. Use the workspace picker to revisit a recent SSH project. Use **Disconnect** in **Remote Explorer** when you are finished.
 
