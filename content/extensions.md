@@ -20,6 +20,12 @@ Devyy supports contributions such as TextMate grammars, snippets, themes, and fi
 Check the activation error under **Installed**. Run `node --version` and restart Devyy if you changed PATH. If Node is available, the extension may use a VS Code workbench API Devyy does not support yet. Install packages you trust because extension code runs with your user account's permissions.
 :::
 
+## Configure an extension
+
+Open **Settings → Extension settings** to see the settings that the extensions you installed declare. Each extension gets its own section, and its values are shown next to the label. Changes are saved as soon as you confirm them, and the reset button restores the default the extension ships with.
+
+Extensions that do not declare any settings do not appear here. Use their own commands or configuration file instead.
+
 ## Configure a language server
 
 Open **Settings → Language servers** to see detected servers and add a manual configuration. A language server can supply features such as go to definition, formatting, and diagnostics independently of a theme or syntax grammar. If a command cannot be found, make sure the language server is installed and visible on the app’s PATH. Manual settings take priority over detected configurations.

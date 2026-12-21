@@ -23,7 +23,28 @@ Choose **Open workspace** from the server's menu. If prompted, enter your SSH pa
 Files, terminal sessions, and Git operations in an SSH workspace use the remote host. If a command is missing, check whether the tool is installed on that machine.
 :::
 
-To work from a subfolder, right-click it in Explorer and choose **Set as SSH project folder**. Use the workspace picker to revisit a recent SSH project. Use **Disconnect** in **Remote Explorer** when you are finished.
+Use **Disconnect** in **Remote Explorer** when you are finished.
+
+## Sign in without guessing
+
+Devyy checks what it can use before it asks for anything. When you choose **Sign in** for a saved server, the dialog explains which methods are available and which one it will try first:
+
+- **SSH agent** — Devyy uses the keys your agent already holds. No password and no passphrase.
+- **Private key** — Devyy signs in with the key file you chose. No password and no passphrase.
+- **Private key with passphrase** — your key is protected, so Devyy asks for the passphrase once to unlock it.
+- **Password** — no key was found, so the account password is needed.
+
+Pick a different method if the suggested one does not work. The credentials you enter are kept for the session only and are never written to disk.
+
+## Change the project folder
+
+Right-click a folder in the remote project tree and choose **Set as SSH project folder**. Devyy reconnects to that folder and remembers it for the next time you open the server.
+
+## Revisit a remote project
+
+Servers you connected to appear in **Recent projects** next to your local folders. Choosing one reconnects to the same folder on the same server.
+
+Once connected, open a file and verify the remote path in the project tree. Files, terminal sessions, and Git operations in the workspace use the remote host. Install project tooling on that host if the remote terminal cannot find it.
 
 ## Forward a remote service
 
