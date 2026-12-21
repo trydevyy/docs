@@ -12,15 +12,15 @@ Pick the installer for your computer, then open a folder to start editing. You c
 Open [Devyy downloads](https://www.devyy.dev/download/) and match the package to your operating system and CPU.
 
 :::tabs
-:::tab title="Windows"
+:::tab title="Windows" icon="windows"
 Run the EXE installer, then open Devyy from Start. Devyy uses the Microsoft Edge WebView2 runtime to display the editor.
 :::
 
-:::tab title="macOS"
+:::tab title="macOS" icon="macos"
 Choose **ARM64** for Apple silicon or **x64** for Intel. Open the DMG, drag Devyy into **Applications**, and launch it from there.
 :::
 
-:::tab title="Linux"
+:::tab title="Linux" icon="linux"
 Use the DEB if your package manager supports it. For the AppImage, open a terminal in the download folder and replace the example filename with the file you downloaded.
 
 
